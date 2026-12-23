@@ -1,0 +1,6 @@
+{
+  "name": "Спидфорс",
+  "description": "Аркадный раннер о спидстерах: играйте за Барри Аллена, убегайте от Чёрного Флэша, собирайте монеты, качайте скорость и открывайте новых героев.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
